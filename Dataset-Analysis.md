@@ -1,1 +1,0 @@
-![](https://github.com/ashutoshdube/Kargo/blob/master/Images/Screen%20Shot%202017-01-12%20at%201.14.34%20AM.png)
