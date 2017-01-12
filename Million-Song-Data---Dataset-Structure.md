@@ -12,7 +12,7 @@ One thing that had been helpful was the diagrammatic representation of available
 
 Also, the HDFView tool has been really helpful in analyzing the file structure.https://support.hdfgroup.org/products/java/hdfview/ 
 
-Below is the list of groups, datasets, and fields from the dataset that have been used in the project.
+Below is the list of groups, datasets, and fields from the dataset that have been used in the project for the purpose of analysis.
 
 
 * Analysis
