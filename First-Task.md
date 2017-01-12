@@ -1,1 +1,59 @@
-The first task for the project was to understand the data model for the Million Song Dataset and fetch information like artist name, location, track_id, etc. After fetching the fields, the data has to be stored in spark RDD or data frames. The GetTrackDetails.py script implements this functionality. There are many data fields available with each track, however, only a few of them have meaningful values. Hence, the script gets fields from only "songs" dataset from all the groups.
+The first task for the project was to understand the data model for the Million Song Dataset and fetch information like artist name, location, track_id, etc. After fetching the fields, the data has to be stored in spark RDD or data frames. The GetTrackDetails.py script implements this functionality. There are many data fields available with each track, however, only a few of them have meaningful values. Hence, the script gets fields from only "songs" dataset from all the groups. Below is the list of group, dataset, field fetched:
+
+* analysis
+  * mode_confidence
+  * idx_tatums_start
+  * key_confidence
+  * energy
+  * idx_segments_loudness_max
+  * idx_beats_confidence
+  * idx_segments_pitches
+  * duration
+  * end_of_fade_in
+  * time_signature_confidence
+  * idx_segments_loudness_max_time
+  * idx_sections_start
+  * track_id
+  * danceability
+  * idx_segments_loudness_start
+  * idx_sections_confidence
+  * analysis
+  * start_of_fade_out
+  * idx_tatums_confidence
+  * _sample_rate
+  * idx_bars_start
+  * idx_bars_confidence
+  * idx_segments_timbre
+  * tempo
+  * idx_segments_start
+  * idx_beats_start
+  * key
+  * audio_md5
+  * idx_segments_confidence
+  * mode
+  * time_signature
+  * loudness
+* metadata
+  * song_id
+  * artist_longitude
+  * title
+  * artist_playmeid
+  * idx_similar_artists
+  * artist_name
+  * artist_7digitalid
+  * release
+  * artist_hotttnesss
+  * artist_latitude
+  * release_7digitalid
+  * song_hotttnesss
+  * artist_mbid
+  * genre
+  * artist_familiarity
+  * artist_id
+  * analyzer_version
+  * track_7digitalid
+  * idx_artist_terms
+  * artist_location
+* musicbrainz
+  * idx_artist_mbtags
+  * year      
