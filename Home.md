@@ -1,4 +1,4 @@
-Welcome to the Kargo wiki!
+Welcome to the Million Song Data Analysis wiki!
 
 Million song dataset(MSD) is a collection of audio features and metadata for a million popular sound tracks provided by Columbia University, in conjunction with the EchoNest company. The dataset is enriched by adding metadata features from various sources like Last.fm, MusixMatch, Nest, etc. The total size of the available dataset is 380 gb. With such a huge database with more than 50 data points about tracks, the dataset opens many possibilities for analyzing it and finding out trends in music over last few decades. However, processing the entire dataset would require comparably powerful systems.
 
