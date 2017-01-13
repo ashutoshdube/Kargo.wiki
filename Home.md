@@ -1,1 +1,6 @@
 Welcome to the Kargo wiki!
+
+Million song dataset(MSD) is a collection of audio features and metadata for a million popular sound tracks provided by Columbia University, in conjunction with the EchoNest company. The dataset is enriched by adding metadata features from various sources like Last.fm, MusixMatch, Nest, etc. The total size of the available dataset is 380 gb. With such a huge database with more than 50 data points about tracks, the dataset opens many possibilities for analyzing it and finding out trends in music over last few decades. However, processing the entire dataset would require comparably powerful systems.
+
+The owners of MSD also released a subset of the original dataset with randomly selected records. The size of the dataset is around 1.8 gb. This project aims to understand this subset, analyze it, and try and find meaning patterns. The project makes use of Apache Spark, a distributed computing framework. The framework also provides machine learning libraries for doing the analysis. The project has been built using the python API's provided by Spark.
+ 
